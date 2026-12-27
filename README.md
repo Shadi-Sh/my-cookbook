@@ -1,4 +1,4 @@
-> Release update, 27 October 2026: repository public, MIT and private vulnerability reporting enabled. Security patches deployed as Sites v13; live text/image acceptance passed. Renewed feature freeze: `alpha-freeze-2026-10-27-security`. Remaining account/device gates are documented in [release evidence](docs/security-release-2026-10-27.md).
+> Live release, 27 December 2026: PR #10 merged; Sites v14 security updates published. Text/image AI flows and scoped access checks passed. Current feature freeze: `alpha-freeze-2026-12-27-security`. See [release evidence](docs/security-release-2026-12-27.md).
 
 # My Cookbook · Mein Kochbuch
 
@@ -81,7 +81,7 @@ The [CI workflow](.github/workflows/check.yml) runs tests, type checking, build,
 
 Notebook writes are limited to **1 MiB** (up to 500 recipes in the schema); photos to **600 per owner / 2 MiB each**. Backups support compact JSON up to **20 MiB**, with a **14 MiB raw-photo export limit**. Restore protects existing state on failure and may refuse near the photo quota. Referenced photos are protected; explicit orphan cleanup has a 24-hour grace period. **Backups are unencrypted and must stay private.**
 
-The targeted December security updates in PR #10 pass a full dependency audit on **27 December 2026** with **zero known advisories**, including development dependencies. The live Site has not yet been redeployed with these December patches. See [dependency remediation](docs/dependency-security.md). This is a dated scan, not a security certification. The hosted security release is verified in the release evidence above.
+The targeted December security updates in PR #10 pass a full dependency audit on **27 December 2026** with **zero known advisories**, including development dependencies. The December patches are now live as Sites v14; see the release evidence above. See [dependency remediation](docs/dependency-security.md). This is a dated scan, not a security certification. The hosted security release is verified in the release evidence above.
 
 Original project code is available under the [MIT license](LICENSE), with [third-party notices](THIRD_PARTY_NOTICES.md) preserved. See [contributing](CONTRIBUTING.md) and [security reporting](SECURITY.md). Repository visibility is a separate release decision; a public source repository does not expose private recipe libraries.
 

@@ -52,6 +52,6 @@ All selected releases meet the existing seven-day minimum release age; npm publi
 
 Validation: **106/106 automated tests**, TypeScript, Worker build, Drizzle schema check and the targeted parser/tooling smoke pass locally. Existing tests cover imports/AI decoding, units, per-user quota/reset/concurrency, SQLite owner isolation, backup/restore and error categorization. No additional product test scaffolding or feature work was added. GitHub CI runs the same tests/types/build and the existing audit and secret-history scan; consult PR #10 for the exact checked commit and results.
 
-This change is prepared in PR #10; **the live Site has not been redeployed with these December patches**. The previously documented live isolation acceptance remains evidence for that earlier runtime. A separate controlled release and live verification are required before claiming that production runs these patches. Existing freeze tags are unchanged.
+PR #10 is merged and these patches are deployed as **Sites v14**. [Post-release text/image and scoped access verification](security-release-2026-12-27.md) passed. The full earlier two-account write acceptance is not claimed as repeated post-patch. Previous freeze tags remain unchanged; the new tag is recorded in the release evidence.
 
 Advisory references: [React RSC](https://github.com/advisories/GHSA-xqc2-xf4c-x3h3), [cross-spawn](https://github.com/advisories/GHSA-ghv9-86vm-4v8m), [Vite](https://github.com/advisories/GHSA-p4f5-76q4-ffq7), [minimatch patch](https://github.com/advisories/GHSA-3924-r96c-gp9w).
