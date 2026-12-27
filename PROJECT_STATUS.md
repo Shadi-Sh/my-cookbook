@@ -24,9 +24,11 @@ No complete recipe translation, LLM/vector search, billing infrastructure or new
 - Full local photo-backup restore passed with byte integrity and protected-reference deletion tests. This does not prove production restore on a separate real account.
 - Deterministic ingredient aliases already match milk/Milch/شیر. Controlled live provider comparison accepted both string content and a text-part array; no general request-format defect demonstrated.
 
-## Open gates and risks
+## Readiness and remaining limits
 
-The agreed live two-account isolation gate has passed; see [observation methods and scope](docs/live-owner-isolation.md). A fresh physical iPhone text retest remains unverified. Cloudflare Free and actual usage were checked live (80.75/10,000 before the Owner exception). A feature freeze is not an Alpha-ready or public-release approval.
+**Alpha-ready for the moderated P01–P03 pilot phase; P01 may start.** The [readiness review](docs/alpha-readiness.md) distinguishes direct observations from Founder reports and preserves the main-test capacity boundary.
+
+The agreed live two-account isolation gate has passed; see [observation methods and scope](docs/live-owner-isolation.md). The Founder now confirms the physical iPhone text flow and retained review status; that gate is closed. Cloudflare Free and actual usage were checked live (80.75/10,000 before the Owner exception). A feature freeze is not an Alpha-ready or public-release approval.
 
 The October repository preparation passed 106 tests, TypeScript, build and a zero-advisory dependency audit at that time. The initial 27 December PR #10 CI audit reported 3 critical, 4 high and 13 moderate dependency advisories. Targeted remediation now yields zero known advisories, with 106 local tests, TypeScript and Worker build passing; the latest PR checks provide CI status. No audit gate was bypassed. The December dependency patches are deployed as Sites v14. The complete two-account live isolation acceptance preceded the patches; the post-release scoped access checks are documented in the release evidence above. Historical remediation is documented in [dependency security](docs/dependency-security.md). Production was redeployed as Sites v13; see the release evidence above. Repository is public; no new test-account access was granted.
 

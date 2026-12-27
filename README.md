@@ -35,11 +35,13 @@ Complete recipe translation, semantic search, nutrition estimation and styled fu
 
 ## Alpha status
 
-The current feature baseline is tagged `alpha-freeze-2026-10-27-security`; previous tags remain available. No new product features are planned until P01–P03 are completed and reviewed. P01 is the owner, so its results will not count as independent validation.
+**Alpha-ready for the moderated P01–P03 pilot phase; P01 may start.** The eight-person main test still needs a current provider-capacity check. [Gate review and evidence limits](docs/alpha-readiness.md).
+
+The current feature baseline is tagged `alpha-freeze-2026-12-27-security`; previous tags remain available. No new product features are planned until P01–P03 are completed and reviewed. P01 is the owner, so its results will not count as independent validation.
 
 - **Verified:** the documented baseline passed 105 automated tests, TypeScript checks and the Worker build. Authenticated live text and image AI flows passed draft → review → save → reload → find again.
-- **Mobile evidence:** the owner confirmed smartphone use and an English AI image import. A fresh physical iPhone text retest remains open.
-- **Owner isolation:** the agreed [two-real-account live checks](docs/live-owner-isolation.md) passed on 27 December 2026, including both-direction foreign photo read/write rejection and logged-out access. The fresh physical iPhone text retest remains open. Synthetic acceptance tests do not count as pilot usage or product demand.
+- **Mobile evidence:** the owner confirmed smartphone use, an English AI image import, and the physical iPhone text flow including editing, saving, reload, finding again and retained review status.
+- **Owner isolation:** the agreed [two-real-account live checks](docs/live-owner-isolation.md) passed on 27 December 2026, including both-direction foreign photo read/write rejection and logged-out access. Synthetic acceptance tests do not count as pilot usage or product demand.
 
 **AI allowance:** the configured owner receives **20 attempts per UTC day**; other accounts receive **2**. Provider failures count, with no automatic retries or paid fallback. Cloudflare Free remains the configured plan; its shared provider limits are separate from personal app quotas.
 

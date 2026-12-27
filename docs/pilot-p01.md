@@ -1,10 +1,10 @@
 # P01 – Owner-Pilot
 
-Status am 19.10.2026: Teilnehmer bestätigt; **noch nicht begonnen**. Erneute Text-/Bild-Liveabnahme bestanden; Start nach neuem Freeze `alpha-freeze-2026-10-20-owner-ai`. Keine Testergebnisse vorwegnehmen. P01 ist der Projekt-Owner und damit für die Produktvalidierung nicht unabhängig; P02/P03 müssen diese Verzerrung später berücksichtigen.
+Status am 27.12.2026: **technisch startbereit, noch nicht begonnen**. Der Founder bestätigt den iPhone-Texttest einschließlich erhaltenem Prüfstatus. Aktueller Freeze: `alpha-freeze-2026-12-27-security`, Sites v14. [Readiness und Grenzen](alpha-readiness.md). P01 ist der Owner und zählt nicht als unabhängige Produktvalidierung. Der technische Test startet die Beobachtungsphase nicht.
 
 ## Erste Session, ungefähr 20–30 Minuten
 
-1. In der Library den Startbestand als Zahl notieren. Demo- und synthetische `Alpha …`-Testrezepte ausnehmen. Vorhandene echte Rezepte zählen nicht als neue Pilotimporte.
+1. In der Library den Startbestand als Zahl notieren. Alle Demo- und synthetischen Testrezepte ausnehmen, einschließlich `Alpha …`, `Release-Test …`, `Isolation…` und iPhone-Texttest. Vorhandene echte Rezepte zählen nicht als neue Pilotimporte.
 2. Persönliches KI-Kontingent prüfen: mindestens **zwei verfügbare Versuche**; konfigurierte Owner-Ausnahme 20/Tag, andere Konten 2/Tag. Tests durch Entwickler während der Session unterlassen.
 3. Ein **eigenes echtes Rezept, das du behalten möchtest**, als Text importieren. Startzeit, Ende der Extraktion und Speicherzeit notieren. Keine Inhalte ins Protokoll übernehmen.
 4. Ergebnis mit der Quelle vergleichen, Mengen/Einheiten/Schritte prüfen, notwendige Änderungen durchführen und bewusst speichern. Korrekturschwere und Hilfe festhalten. KI-Herkunft bleibt sichtbar; „So übernommen“ ist ungeprüft.
