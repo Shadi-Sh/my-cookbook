@@ -2,6 +2,10 @@
 
 Prüfstand: 2026-10-03 (Europe/Berlin). Fokus dieses Changes: Datenintegrität und sichere private Alpha-Nutzung. Kein neuer KI-Anbieter, keine zusätzliche Infrastruktur, keine Änderung der Sites-Freigabe. Parallele Product-Metriken werden separat vorbereitet und sind nicht Teil dieses Changes.
 
+## Sicherheitsrelease live: 27. Dezember 2026
+
+PR #10 ist gemerged und als Sites v14 veröffentlicht. Text- und Bild-KI-Import bis Review/Save/Reload/Suche samt Prüfmarkierungen bestanden. Anonyme Lese-/Schreibzugriffe und selbst gesetzte Identitätsheader werden abgelehnt; fremdes Foto nicht lesbar. Die aktuelle öffentliche Site-Freigabe (Revision 3) blieb unverändert, Notizbücher bleiben an angemeldete Besitzer gebunden. [Release-Nachweis und Grenzen](security-release-2026-12-27.md).
+
 ## Aktueller Endstand: Live-Isolation bestanden am 27. Dezember 2026
 
 Der vereinbarte Test mit zwei echten Konten ist bestanden: eigene Speicherung und Suche, fremde Fotozugriffe in beiden Richtungen `404`, fremde Fotozuordnung beim Notizbuchschreiben in beiden Richtungen `400` bei unverändertem Notizbuch/Versionsstand, nach Abmeldung Notizbuch und eigenes Foto `401`. Browserbeobachtungen und vom Founder ausgeführte Konsolentests sind im [Abnahmenachweis](live-owner-isolation.md) getrennt ausgewiesen. Frühere offene Zwei-Konten-Einträge weiter unten sind historische Zwischenstände. Physischer iPhone-Textretest und aktualisierte Providerreserve werden dadurch nicht bestätigt; keine pauschale Alpha-ready-Meldung.
