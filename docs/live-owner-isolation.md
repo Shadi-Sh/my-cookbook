@@ -26,3 +26,7 @@ This closes the scoped live owner-isolation gate. It does not claim a penetratio
 Synthetic test records remain clearly marked in their respective libraries and do not count as P01–P03 product usage or demand. P01 has not been started by these checks. Existing feature-freeze tags, authentication/storage architecture, access policy, quotas and runtime code remain unchanged. No deployment is required for this documentation update.
 
 Raw local evidence stays outside the public repository. This summary excludes account emails/IDs, image IDs, recipe contents, credentials and console dumps. Dependency-audit counts and test totals from the October release remain historical snapshots; this acceptance does not refresh them.
+
+## Separate CI security blocker
+
+[PR #10 CI run](https://github.com/Shadi-Sh/my-cookbook/actions/runs/52117280159) on 27 December reports **3 critical, 4 high and 13 moderate dependency advisories**. The secret-history scan passed; the validation job stopped at the dependency audit before tests/types/build. Dependency inputs are unchanged by this PR. Local Markdown links and whitespace checks passed. The PR remains open without a merge or audit bypass, pending separate security remediation. This does not invalidate the scoped live isolation results above or justify an Alpha-ready declaration. The advisories need applicability/patch review; the audit alone is not proof of exploitation.
