@@ -64,3 +64,7 @@ The agreed live two-real-account checks passed: own save/reload/search, foreign 
 ## Dependency follow-up — 27 December 2026
 
 PR #10 applies targeted patches after CI reported 3 critical, 4 high and 13 moderate dependency advisories. The updated local graph has zero known advisories and passes 106 tests, TypeScript, Worker build and compatibility checks. The [maintenance record](docs/dependency-security.md#targeted-follow-up--27-december-2026) lists versions and risks. CI audit/secret gates remain enabled. These December patches are now live as Sites v14; see the release evidence above for post-release access checks and the distinction from the earlier complete two-account test.
+
+## Physical-device acceptance and pilot readiness — 27 December 2026
+
+The Founder reports the real iPhone text flow passed through edit/save/reload/find with retained review status. [Alpha readiness](docs/alpha-readiness.md) now permits the moderated pilot scope; this does not certify security or approve the eight-person study. Device/version details were not supplied. Historical audits and provider usage are not treated as fresh measurements.

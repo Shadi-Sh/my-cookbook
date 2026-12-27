@@ -1,3 +1,5 @@
+> Current readiness decision, 27 December 2026: physical iPhone text gate passed by Founder report. **Alpha-ready for the moderated P01–P03 pilot phase; P01 may start.** Eight-person main-test capacity is a separate outstanding check. [Evidence, conditions and limits](alpha-readiness.md). The existing security freeze tag remains unchanged; older open-gate entries below are historical.
+
 > Current security freeze, 27 December 2026: `alpha-freeze-2026-12-27-security` at merged runtime baseline `7bde873`. Sites v14 is live and post-release text/image and scoped access checks passed. [Exact release and remaining limits](security-release-2026-12-27.md). Earlier tags and snapshots below remain unchanged.
 
 > Security release verified on 27 October 2026: Sites v13; renewed feature freeze `alpha-freeze-2026-10-27-security`. Both live AI flows passed after dependency patches. See [release evidence and remaining gates](security-release-2026-10-27.md). This supersedes the release status below; historical tags remain unchanged.

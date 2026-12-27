@@ -2,6 +2,10 @@
 
 Prüfstand: 2026-10-03 (Europe/Berlin). Fokus dieses Changes: Datenintegrität und sichere private Alpha-Nutzung. Kein neuer KI-Anbieter, keine zusätzliche Infrastruktur, keine Änderung der Sites-Freigabe. Parallele Product-Metriken werden separat vorbereitet und sind nicht Teil dieses Changes.
 
+## Alpha-Entscheidung und iPhone-Abnahme: 27. Dezember 2026
+
+Founder bestätigt den echten iPhone-Texttest: KI-Import, Bearbeiten, Speichern, Neuladen und Wiederfinden funktionieren; Prüfstatus bleibt erhalten. Damit ist dieser Geräte-Gate geschlossen. Geräte-/iOS-/Browserversion wurden nicht separat genannt; keine erfundenen Messwerte. **Alpha-ready für die moderierte Pilotphase P01–P03; P01 kann starten.** Haupttest mit acht Personen erst nach aktuellem Provider-Verbrauchs-/Reserveabgleich. [Vollständige Bewertung und Grenzen](alpha-readiness.md). Ältere offene Geräte-/Kontoeinträge unten sind historische Zwischenstände.
+
 ## Sicherheitsrelease live: 27. Dezember 2026
 
 PR #10 ist gemerged und als Sites v14 veröffentlicht. Text- und Bild-KI-Import bis Review/Save/Reload/Suche samt Prüfmarkierungen bestanden. Anonyme Lese-/Schreibzugriffe und selbst gesetzte Identitätsheader werden abgelehnt; fremdes Foto nicht lesbar. Die aktuelle öffentliche Site-Freigabe (Revision 3) blieb unverändert, Notizbücher bleiben an angemeldete Besitzer gebunden. [Release-Nachweis und Grenzen](security-release-2026-12-27.md).
