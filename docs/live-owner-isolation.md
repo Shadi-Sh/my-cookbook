@@ -23,10 +23,12 @@ An initially shared library view occurred before the explicit fresh sign-in as B
 
 This closes the scoped live owner-isolation gate. It does not claim a penetration test, exhaustive authorization proof, destructive cross-owner deletion coverage, fresh physical iPhone text verification, or current provider-capacity measurement. Earlier dated documents stating that two-account isolation was open are superseded for this gate by this record.
 
-Synthetic test records remain clearly marked in their respective libraries and do not count as P01–P03 product usage or demand. P01 has not been started by these checks. Existing feature-freeze tags, authentication/storage architecture, access policy, quotas and runtime code remain unchanged. No deployment is required for this documentation update.
+Synthetic test records remain clearly marked in their respective libraries and do not count as P01–P03 product usage or demand. P01 has not been started by these checks. The isolation acceptance itself changed no application source, schema, access policy or quota. Existing feature-freeze tags remain unchanged. Dependency remediation and its separate release boundary are described below.
 
 Raw local evidence stays outside the public repository. This summary excludes account emails/IDs, image IDs, recipe contents, credentials and console dumps. Dependency-audit counts and test totals from the October release remain historical snapshots; this acceptance does not refresh them.
 
-## Separate CI security blocker
+## Dependency blocker and remediation
 
-[PR #10 CI run](https://github.com/Shadi-Sh/my-cookbook/actions/runs/52117280159) on 27 December reports **3 critical, 4 high and 13 moderate dependency advisories**. The secret-history scan passed; the validation job stopped at the dependency audit before tests/types/build. Dependency inputs are unchanged by this PR. Local Markdown links and whitespace checks passed. The PR remains open without a merge or audit bypass, pending separate security remediation. This does not invalidate the scoped live isolation results above or justify an Alpha-ready declaration. The advisories need applicability/patch review; the audit alone is not proof of exploitation.
+The [initial PR #10 CI run](https://github.com/Shadi-Sh/my-cookbook/actions/runs/52117280159) on 27 December reported **3 critical, 4 high and 13 moderate dependency advisories** and stopped before tests/types/build. The subsequent Founder-authorized security work in this PR applies targeted dependency patches. The full local audit now has zero known advisories; 106 tests, TypeScript, Worker build and the additional tooling checks pass. See [versions, compatibility risks and release boundaries](dependency-security.md#targeted-follow-up--27-december-2026). No audit gate was bypassed; the latest PR checks are the authoritative CI status.
+
+These dependency changes have not been deployed to the live Site. The live observations above precede these patches; automated regressions on the updated branch do not constitute a new live acceptance. No Alpha-ready declaration follows from this record alone.

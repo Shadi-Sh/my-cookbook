@@ -26,3 +26,32 @@ The production Site has a separate release lifecycle. Preparing/merging this rep
 - [sharp](https://github.com/advisories/GHSA-wq5f-xc86-pv6w)
 
 The full redacted/local audit outputs are evidence for this review and are not user telemetry. Re-run the current registry audit before the next release rather than treating these counts as permanent.
+
+## Targeted follow-up — 27 December 2026
+
+The initial PR #10 audit blocked CI with **3 critical, 4 high and 13 moderate** advisories. The corrected dependency graph now reports **zero known advisories across all severities**, including development tools. This is a dated registry result, not a claim about future findings or the currently deployed Site.
+
+| Dependency | Previous → selected | Purpose |
+| --- | --- | --- |
+| React / React DOM / react-server-dom-webpack | 19.2.8 → 19.2.9 | Align the React family on the patched RSC release |
+| Next / eslint-config-next | 16.4.1 → 16.4.5 | Resolve reported Next advisories while retaining the existing release line |
+| Vite | 8.1.6 → 8.1.7 | Patched development-server release; existing loopback restriction retained |
+| cross-spawn 7 | 7.0.6 → 7.1.1 | Cover reported command-injection ranges, including Windows tooling |
+| ws 8 | 8.21.0 → 8.23.0 | Resolve the reported WebSocket memory-exhaustion advisory |
+| es-toolkit | 1.50.0 → 1.53.1 | Resolve the reported high-severity advisory |
+| satori | 0.16.0 → 0.33.5 | Resolve the reported transitive rendering advisory |
+| minimatch 10 consumers | 10.2.5 → 11.0.10 | The reported affected ranges require the newer major; 11.0.10 also avoids a low-severity matcher-cache advisory in 11.0.8 |
+| terser 5 | 5.47.1 → 5.51.3 | Resolve the reported tooling advisory |
+| semver 6 / 7 | 6.3.1 / 7.8.5 → 6.3.2 / 7.8.6 | Keep both major lines and patch reported ranges |
+
+Only dependency manifests and lockfile change application inputs. Existing Vinext, Cloudflare plugin, authentication, owner checks, quotas, database schema, AI provider and product behavior are retained. The larger lock diff includes aligned Next native packages, React peer-resolution keys and transitive dependencies required by the selected releases; it is not a broad upgrade to latest versions.
+
+The minimatch major override and satori pre-1.0 minor jump deserve future review/removal once their parents require safe versions. There are no direct satori/next-og/ImageResponse imports in app/lib/components; this alone is not a proof of unreachability. Compatibility was checked with the full app build and an ESLint/TypeScript-parser smoke check for the affected tooling. No vulnerable-version exception or advisory suppression was added.
+
+All selected releases meet the existing seven-day minimum release age; npm publication metadata was checked and pnpm's strict release/build policies remain enabled. The minimatch 11.0.10 release was published on 30 November, before the policy cutoff. `package.json` and `pnpm-workspace.yaml` overrides agree; the final frozen-lockfile installation passes.
+
+Validation: **106/106 automated tests**, TypeScript, Worker build, Drizzle schema check and the targeted parser/tooling smoke pass locally. Existing tests cover imports/AI decoding, units, per-user quota/reset/concurrency, SQLite owner isolation, backup/restore and error categorization. No additional product test scaffolding or feature work was added. GitHub CI runs the same tests/types/build and the existing audit and secret-history scan; consult PR #10 for the exact checked commit and results.
+
+This change is prepared in PR #10; **the live Site has not been redeployed with these December patches**. The previously documented live isolation acceptance remains evidence for that earlier runtime. A separate controlled release and live verification are required before claiming that production runs these patches. Existing freeze tags are unchanged.
+
+Advisory references: [React RSC](https://github.com/advisories/GHSA-xqc2-xf4c-x3h3), [cross-spawn](https://github.com/advisories/GHSA-ghv9-86vm-4v8m), [Vite](https://github.com/advisories/GHSA-p4f5-76q4-ffq7), [minimatch patch](https://github.com/advisories/GHSA-3924-r96c-gp9w).
