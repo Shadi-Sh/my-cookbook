@@ -56,3 +56,11 @@ Gitleaks 8.30.1 scanned all locally fetched Git refs with redacted output and fo
 ### Reporting a vulnerability
 
 Do not post credentials, private recipes or exploit details in public issues. GitHub private vulnerability reporting is enabled: use **Security → Report a vulnerability**. If it is unavailable, contact the [repository owner](https://github.com/Shadi-Sh) privately through an established channel; otherwise open only a neutral request for a private contact channel, without vulnerability details. A dedicated security inbox is not configured. Private vulnerability reporting was verified enabled after publication on 27 October 2026.
+
+## Live owner-isolation acceptance — 27 December 2026
+
+The agreed live two-real-account checks passed: own save/reload/search, foreign photo reads rejected with 404, foreign photo references in notebook writes rejected with 400 without changes to state/version, and notebook/photo access rejected with 401 after sign-out. The [acceptance record](docs/live-owner-isolation.md) distinguishes direct browser observations from the Founder's manual console results and defines the limits. This supersedes older statements above that the two-account gate remains open; it does not refresh historical dependency audits or close separate device/pilot gates. No runtime or access-policy change was made.
+
+## Dependency follow-up — 27 December 2026
+
+PR #10 applies targeted patches after CI reported 3 critical, 4 high and 13 moderate dependency advisories. The updated local graph has zero known advisories and passes 106 tests, TypeScript, Worker build and compatibility checks. The [maintenance record](docs/dependency-security.md#targeted-follow-up--27-december-2026) lists versions and risks. CI audit/secret gates remain enabled. These December patches have not been deployed; earlier live isolation evidence is not a post-patch live test.

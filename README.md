@@ -39,7 +39,7 @@ The current feature baseline is tagged `alpha-freeze-2026-10-27-security`; previ
 
 - **Verified:** the documented baseline passed 105 automated tests, TypeScript checks and the Worker build. Authenticated live text and image AI flows passed draft → review → save → reload → find again.
 - **Mobile evidence:** the owner confirmed smartphone use and an English AI image import. A fresh physical iPhone text retest remains open.
-- **Open gates:** isolation between two actual live accounts remains unresolved. Synthetic acceptance tests do not count as pilot usage or product demand.
+- **Owner isolation:** the agreed [two-real-account live checks](docs/live-owner-isolation.md) passed on 27 December 2026, including both-direction foreign photo read/write rejection and logged-out access. The fresh physical iPhone text retest remains open. Synthetic acceptance tests do not count as pilot usage or product demand.
 
 **AI allowance:** the configured owner receives **20 attempts per UTC day**; other accounts receive **2**. Provider failures count, with no automatic retries or paid fallback. Cloudflare Free remains the configured plan; its shared provider limits are separate from personal app quotas.
 
@@ -81,7 +81,7 @@ The [CI workflow](.github/workflows/check.yml) runs tests, type checking, build,
 
 Notebook writes are limited to **1 MiB** (up to 500 recipes in the schema); photos to **600 per owner / 2 MiB each**. Backups support compact JSON up to **20 MiB**, with a **14 MiB raw-photo export limit**. Restore protects existing state on failure and may refuse near the photo quota. Referenced photos are protected; explicit orphan cleanup has a 24-hour grace period. **Backups are unencrypted and must stay private.**
 
-The full dependency audit on **27 October 2026** reports **zero known advisories**, including development dependencies. See [dependency remediation](docs/dependency-security.md). This is a dated scan, not a security certification. The hosted security release is verified in the release evidence above.
+The targeted December security updates in PR #10 pass a full dependency audit on **27 December 2026** with **zero known advisories**, including development dependencies. The live Site has not yet been redeployed with these December patches. See [dependency remediation](docs/dependency-security.md). This is a dated scan, not a security certification. The hosted security release is verified in the release evidence above.
 
 Original project code is available under the [MIT license](LICENSE), with [third-party notices](THIRD_PARTY_NOTICES.md) preserved. See [contributing](CONTRIBUTING.md) and [security reporting](SECURITY.md). Repository visibility is a separate release decision; a public source repository does not expose private recipe libraries.
 

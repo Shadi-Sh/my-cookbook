@@ -2,6 +2,10 @@
 
 Prüfstand: 2026-10-03 (Europe/Berlin). Fokus dieses Changes: Datenintegrität und sichere private Alpha-Nutzung. Kein neuer KI-Anbieter, keine zusätzliche Infrastruktur, keine Änderung der Sites-Freigabe. Parallele Product-Metriken werden separat vorbereitet und sind nicht Teil dieses Changes.
 
+## Aktueller Endstand: Live-Isolation bestanden am 27. Dezember 2026
+
+Der vereinbarte Test mit zwei echten Konten ist bestanden: eigene Speicherung und Suche, fremde Fotozugriffe in beiden Richtungen `404`, fremde Fotozuordnung beim Notizbuchschreiben in beiden Richtungen `400` bei unverändertem Notizbuch/Versionsstand, nach Abmeldung Notizbuch und eigenes Foto `401`. Browserbeobachtungen und vom Founder ausgeführte Konsolentests sind im [Abnahmenachweis](live-owner-isolation.md) getrennt ausgewiesen. Frühere offene Zwei-Konten-Einträge weiter unten sind historische Zwischenstände. Physischer iPhone-Textretest und aktualisierte Providerreserve werden dadurch nicht bestätigt; keine pauschale Alpha-ready-Meldung.
+
 ## Endstand nach Sicherheitsrelease: 27. Oktober 2026
 
 Version 13 ist live. 106 Tests, TypeScript, Build und die erneuten Live-Kernflows für Text- und Bild-KI sind bestanden. Zugriffspolicy unverändert: eingeschränkter Custom-Zugriff mit einem zusätzlichen Viewer. Zwei echte Live-Konten bleiben ungeprüft. Neuer Feature-Freeze und genaue Grenzen: [Release-Nachweis](security-release-2026-10-27.md). Die folgenden älteren Prüfeinträge sind historische Nachweise.
@@ -20,7 +24,7 @@ Text-Requestvergleich und aktueller Nachweis stehen in `ai-text-image-comparison
 | Anonyme Live-API | GET `/api/state` und nicht existierendes Foto: 401 | Bestätigt |
 | Gefälschte Live-Identität | GET state mit selbst gesetzten Identitätsheadern: 401 | Bestätigt |
 | Echter angemeldeter Live-Owner | Browser zeigt vorhandene Recipe Library | Bestätigt, keine Nutzerdaten geändert |
-| Zwei reale Live-Konten | Ein zusätzlicher Viewer ist zugelassen; vollständiger Isolationstest mit beiden echten Sitzungen fehlt | Offen |
+| Zwei reale Live-Konten | Eigene Daten getrennt; fremde Fotos 404; fremde Fotozuordnung 400 ohne Änderung; nach Logout 401. [Nachweis und Grenzen](live-owner-isolation.md) | Bestanden am 27.12.2026 |
 | Besitzertrennung im Repository | Echte SQLite-Abfragen, zwei Besitzer, fremde Fotos und Notizbücher | Automatisiert bestanden |
 | Same-Origin | Lokale authentifizierte POST-Anfrage mit fremdem Origin: 403 | Bestätigt |
 | Foto-Backup → Restore | Mobile Browseransicht: Foto-Upload, speichern, Download, dieselbe Datei einlesen, Restore | Vollständig lokal bestanden |
