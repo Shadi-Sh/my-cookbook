@@ -56,3 +56,7 @@ Gitleaks 8.30.1 scanned all locally fetched Git refs with redacted output and fo
 ### Reporting a vulnerability
 
 Do not post credentials, private recipes or exploit details in public issues. GitHub private vulnerability reporting is enabled: use **Security → Report a vulnerability**. If it is unavailable, contact the [repository owner](https://github.com/Shadi-Sh) privately through an established channel; otherwise open only a neutral request for a private contact channel, without vulnerability details. A dedicated security inbox is not configured. Private vulnerability reporting was verified enabled after publication on 27 October 2026.
+
+## Live owner-isolation acceptance — 27 December 2026
+
+The agreed live two-real-account checks passed: own save/reload/search, foreign photo reads rejected with 404, foreign photo references in notebook writes rejected with 400 without changes to state/version, and notebook/photo access rejected with 401 after sign-out. The [acceptance record](docs/live-owner-isolation.md) distinguishes direct browser observations from the Founder's manual console results and defines the limits. This supersedes older statements above that the two-account gate remains open; it does not refresh historical dependency audits or close separate device/pilot gates. No runtime or access-policy change was made.

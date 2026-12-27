@@ -1,6 +1,6 @@
 > Release update, 27 October 2026: repository public, MIT and private vulnerability reporting enabled. Security patches deployed as Sites v13; live text/image acceptance passed. Renewed feature freeze: `alpha-freeze-2026-10-27-security`. Remaining account/device gates are documented in [release evidence](docs/security-release-2026-10-27.md).
 
-# Project status – 27 October 2026
+# Project status – 27 December 2026
 
 ## Alpha scope
 
@@ -16,6 +16,8 @@ No complete recipe translation, LLM/vector search, billing infrastructure or new
 
 ## Verified evidence
 
+- Live two-real-account isolation acceptance passed on 27 December: own save/reload/search, foreign photo reads and writes rejected in both directions, and logged-out access rejected. Direct observations and Founder-reported console results are distinguished in the acceptance record.
+
 - 105 tests, TypeScript and Worker build passed. Combined PR #4/#5 CI passed before merge.
 - Authenticated live text-only AI import, explicit review/edit/save, reload/search/open passed on 19 October; quantities/ranges and review marks persisted. Test was in the in-app browser.
 - Owner confirmed real-smartphone login, navigation, search, opening/editing/saving, reload, keyboard/scrolling and an English AI image import. Library remains usable when personal AI quota is exhausted.
@@ -24,7 +26,7 @@ No complete recipe translation, LLM/vector search, billing infrastructure or new
 
 ## Open gates and risks
 
-Two actual live accounts for isolation and a fresh physical iPhone text retest remain unverified. Cloudflare Free and actual usage were checked live (80.75/10,000 before the Owner exception). A feature freeze is not an Alpha-ready or public-release approval.
+The agreed live two-account isolation gate has passed; see [observation methods and scope](docs/live-owner-isolation.md). A fresh physical iPhone text retest remains unverified. Cloudflare Free and actual usage were checked live (80.75/10,000 before the Owner exception). A feature freeze is not an Alpha-ready or public-release approval.
 
 Repository preparation now passes 106 tests, TypeScript, build and a full zero-advisory dependency audit. Targeted dependency updates and a sparse-AI-draft regression fix are documented in [dependency security](docs/dependency-security.md). Production was redeployed as Sites v13; see the release evidence above. Repository is public; no new test-account access was granted.
 

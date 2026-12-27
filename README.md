@@ -39,7 +39,7 @@ The current feature baseline is tagged `alpha-freeze-2026-10-27-security`; previ
 
 - **Verified:** the documented baseline passed 105 automated tests, TypeScript checks and the Worker build. Authenticated live text and image AI flows passed draft → review → save → reload → find again.
 - **Mobile evidence:** the owner confirmed smartphone use and an English AI image import. A fresh physical iPhone text retest remains open.
-- **Open gates:** isolation between two actual live accounts remains unresolved. Synthetic acceptance tests do not count as pilot usage or product demand.
+- **Owner isolation:** the agreed [two-real-account live checks](docs/live-owner-isolation.md) passed on 27 December 2026, including both-direction foreign photo read/write rejection and logged-out access. The fresh physical iPhone text retest remains open. Synthetic acceptance tests do not count as pilot usage or product demand.
 
 **AI allowance:** the configured owner receives **20 attempts per UTC day**; other accounts receive **2**. Provider failures count, with no automatic retries or paid fallback. Cloudflare Free remains the configured plan; its shared provider limits are separate from personal app quotas.
 
